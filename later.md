@@ -1,0 +1,8 @@
+- https://www.youtube.com/watch?v=cMYhGNofHA4
+- https://www.youtube.com/watch?v=Y1-RLAl7iOI 
+- https://github.com/spf13/hugo
+- https://www.goodreads.com/book/show/13553772-the-way-to-go
+- https://www.goodreads.com/book/show/15992715-an-introduction-to-programming-in-go
+- https://github.com/qor/qor
+- http://demo.getqor.com/admin
+- http://talks.golang.org/2014/playground.slide#1 
