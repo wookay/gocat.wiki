@@ -1,2 +1,3 @@
+- Learn X in Y minutes - Where X=Go http://learnxinyminutes.com/docs/go/
 - Hyperpolyglot - C, Go http://hyperpolyglot.org/c
 - Go Data Structures: Interfaces http://research.swtch.com/interfaces
