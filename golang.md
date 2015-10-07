@@ -1,4 +1,5 @@
 - The Evolution of Go https://talks.golang.org/2015/gophercon-goevolution.slide
+ - https://www.youtube.com/watch?v=0ReKdcpNyQg
 - Learn X in Y minutes - Where X=Go http://learnxinyminutes.com/docs/go/
 - Hyperpolyglot - C, Go http://hyperpolyglot.org/c
 - Go by Example https://gobyexample.com/
