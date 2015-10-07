@@ -1,5 +1,6 @@
 - Learn X in Y minutes - Where X=Go http://learnxinyminutes.com/docs/go/
 - Hyperpolyglot - C, Go http://hyperpolyglot.org/c
 - Go by Example https://gobyexample.com/
+- Go Cheat Sheet https://github.com/a8m/go-lang-cheat-sheet
 - Go Data Structures: Interfaces http://research.swtch.com/interfaces
 - GopherVids http://gophervids.appspot.com/
