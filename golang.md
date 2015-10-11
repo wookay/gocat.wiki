@@ -6,3 +6,4 @@
 - Go Cheat Sheet https://github.com/a8m/go-lang-cheat-sheet
 - Go Data Structures: Interfaces http://research.swtch.com/interfaces
 - GopherVids http://gophervids.appspot.com/
+- 50 Shades of Go: Traps, Gotchas, and Common Mistakes for New Golang Devs http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/
