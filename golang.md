@@ -7,3 +7,9 @@
 - Go Data Structures: Interfaces http://research.swtch.com/interfaces
 - GopherVids http://gophervids.appspot.com/
 - 50 Shades of Go: Traps, Gotchas, and Common Mistakes for New Golang Devs http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/
+
+* The Go Programming Language
+ - Alan A. A. Donovan · Brian W. Kernighan
+ - Arriving October 30, 2015 in paperback and e-book
+ - Addison-Wesley; 380pp; ISBN: 978-0134190440
+ - http://gopl.io/
