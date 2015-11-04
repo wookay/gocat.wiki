@@ -20,4 +20,4 @@ Slack API in Go
 https://github.com/nlopes/slack
 
 
-* [favorite packages](https://github.com/wookay/journal/wiki/favorite-packages)
+<< [favorite packages](https://github.com/wookay/journal/wiki/favorite-packages)
