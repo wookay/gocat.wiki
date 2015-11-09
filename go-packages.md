@@ -19,7 +19,7 @@ https://github.com/olivere/elastic
 Slack API in Go
 https://github.com/nlopes/slack
 
-A fast and powerful open source alternative to grep
+[[sift]] A fast and powerful open source alternative to grep
 https://github.com/svent/sift
 
 
