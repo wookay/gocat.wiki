@@ -9,7 +9,7 @@ base/docs/helpdb.jl:julia> "Hello " * "world"
 base/docs/helpdb.jl:"Hello world"
 ```
 
-```
+```sh
 λ ~/head/julia $ grep -R --include "*.jl" Hello base
 base/docs/basedocs.jl:keywords[:hello] = keywords[:hi] = doc"Hello, Human."
 base/docs/basedocs.jl:          return :( println("Hello, ", $name) )
