@@ -1,5 +1,5 @@
 ```sh
-λ ~/head/julia $ **sift Hello -x jl --dirs base/***
+λ ~/head/julia $ sift Hello -x jl --dirs base/*
 base/docs/basedocs.jl:keywords[:hello] = keywords[:hi] = doc"Hello, Human."
 base/docs/basedocs.jl:          return :( println("Hello, ", $name) )
 base/docs/basedocs.jl:          println("Hello, "); println("World!")
